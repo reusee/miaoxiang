@@ -4,10 +4,11 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"miaoxiang"
 	"os"
 	"strconv"
 	"strings"
+
+	"github.com/reusee/miaoxiang"
 )
 
 func main() {
@@ -310,4 +311,3 @@ func runMoniPost(ctx context.Context, client *miaoxiang.Client, args []string) {
 	}
 	printJSON(resp)
 }
-
